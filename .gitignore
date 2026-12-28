@@ -6,3 +6,11 @@
 !*.csv
 !*.txt
 !*.py
+
+# compiled binaries
+/d2dates
+/mact0
+/po2
+/ren0
+/forktalk/p1rfa
+/forktalk/p2rfa
