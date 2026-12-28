@@ -1,3 +1,4 @@
+// @stats: expectation-maximisation for a two-component Gaussian mixture
 #include <stdio.h>
 #include <stdlib.h>
 #include <math.h>

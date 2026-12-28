@@ -1,3 +1,4 @@
+// @arrays: from a start index, look for the nearest 'A' in each direction
 /* up down: this turned out ot be too elaborate .. go to updo2 */
 #include <stdio.h>
 #include <stdlib.h>

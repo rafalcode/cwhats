@@ -1,3 +1,4 @@
+// @arrays: reverse indices in groups of three, unfinished, same faulty method as i3r.c
 /* idxrev.c, reversing every second triple of indices, useful for L->M->R->M->L traversings (M for middle). */
 #include <stdio.h>
 #include <stdlib.h>

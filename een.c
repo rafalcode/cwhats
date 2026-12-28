@@ -1,3 +1,4 @@
+// @strings: sizeof on string literals, and token lengths found with strchr
 /* playing around with string literals */
 #include <stdio.h>
 #include <stdlib.h>

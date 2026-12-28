@@ -1,3 +1,4 @@
+// @strings: array of command strings, inconclusive (doesn't compile)
 /* a bit inconclusive */
 #include <stdio.h>
 #include <stdlib.h>

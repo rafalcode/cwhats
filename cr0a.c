@@ -1,3 +1,4 @@
+// @matrix: column-major to row-major mapping and back on a larger array, printed at another width
 /* where we hard code a 0-5 number sequence to progress columnwise
    but we print it 
    */

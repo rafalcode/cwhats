@@ -1,3 +1,4 @@
+// @time: find the Mondays in a given month
 // from chag
 #include <stdio.h>
 #include <stdlib.h>

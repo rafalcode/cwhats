@@ -1,3 +1,4 @@
+// @basics: one for loop driving two indices
 /* 2 for loops in one?
  * We're used to the single index forloop, but actually
  * it can cope with more. Let's have a look ... */

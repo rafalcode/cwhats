@@ -1,3 +1,4 @@
+// @strings: read the first word of a file into a growable char array
 #include "rdca.h" // has the header stuff, and structs.
 
 ca_t *crea_ca(void)

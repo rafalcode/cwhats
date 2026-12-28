@@ -1,3 +1,4 @@
+// @numbers: compare approximations to pi, also as hex floats (doesn't compile)
 /* approximations to pi and what they might tell you about differences and accuracies 
  * taken from
  * https://en.wikipedia.org/wiki/Approximations_of_%CF%80

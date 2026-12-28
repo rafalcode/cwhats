@@ -1,3 +1,4 @@
+// @graphics: draw horizontal lines and dots to a PNG with cairo
 /* taken from lintx2.c a very old program */
 #include <string.h>
 #include <stdio.h>

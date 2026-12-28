@@ -1,3 +1,4 @@
+// @numbers: scale an image to fit a target width and height while keeping its aspect ratio
 // This is about reducing image and yet retaining the aspect ratio of the original image.
 // Actually this is a permanet problem as chatgpt remindd me:
 // (Note, chatgpt is hard to nail down, to wit:

@@ -1,3 +1,4 @@
+// @basics: set struct members inside a realloc macro (doesn't compile)
 /* very tricky setting struct tio zero in a macro
 #include <stdio.h>
 #include <stdlib.h>

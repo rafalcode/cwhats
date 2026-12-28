@@ -1,3 +1,4 @@
+// @strings: convert digits to an int with a macro instead of atoi
 /* I leave this here really just for the record
  * it's a bloomn filter type of way of obtaining random
  * permutations.

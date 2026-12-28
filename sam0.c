@@ -1,3 +1,4 @@
+// @arrays: codewars: same squares problem as sa0.c, sorting first, unfinished (doesn't compile)
 #include <stdio.h>
 
 // exercises from codewars

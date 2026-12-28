@@ -1,3 +1,4 @@
+// @numbers: abs() is for integers, fabs() (math.h) is for floats and doubles
 /* here I leanrn how the abs() is only for integeters and fabs() is probably what you're looking for
 and that's to be found in the math. library */
 #include <stdio.h>

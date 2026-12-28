@@ -1,3 +1,4 @@
+// @strings: split a filename on / _ and . into tokens with their lengths
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

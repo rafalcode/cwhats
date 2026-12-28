@@ -1,3 +1,4 @@
+// @files: compare name lists across files with a hash table: include, exclude or csv
 /* modification of matread but operating on words instead of floats */
 #include<stdio.h>
 #include<stdlib.h>

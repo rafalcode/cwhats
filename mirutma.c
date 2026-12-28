@@ -1,3 +1,4 @@
+// @matrix: mirror a triangular matrix across its diagonal
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

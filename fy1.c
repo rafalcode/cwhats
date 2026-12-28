@@ -1,3 +1,4 @@
+// @random: random words from the alphabet by Fisher-Yates, with and without replacement
 /* Fisher Yates and making it look like
  * which I call fy0.c
  */

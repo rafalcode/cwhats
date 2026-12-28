@@ -1,3 +1,4 @@
+// @arrays: visit an array outwards from a start index, alternating sides
 /* up down: this turned out ot be too elaborate .. go to updo2 */
 #include <stdio.h>
 #include <stdlib.h>

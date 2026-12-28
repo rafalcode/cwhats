@@ -1,3 +1,4 @@
+// @files: slurp a text file with fread and index its newlines, plus a ring of chars rolled along a string
 /* using fread to slup up a text file
  * now bear in mind you'll probably only want to read single word lists with this */
 #include<stdio.h>

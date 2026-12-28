@@ -1,3 +1,4 @@
+// @numbers: test whether a number is a perfect square without the math library
 /* checking if a certain number is a square without using math library. 
  * Secret is exhaustive forlooping as usual */
 

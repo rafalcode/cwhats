@@ -1,3 +1,4 @@
+// @arrays: reverse an index with N-1-i
 /* the key to reversing indices is N-1-oldidx
  * where N is the size of the array
  * this may seem obvious,bu hwn you haven't been doign it for a while ...

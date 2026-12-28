@@ -1,3 +1,4 @@
+// @random: Fisher-Yates random permutation of 0..n-1
 /* I leave this here really just for the record
  * it's a bloomn filter type of way of obtaining random
  * permutations.

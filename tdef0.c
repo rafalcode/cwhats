@@ -1,3 +1,4 @@
+// @basics: embed a text file in a program as a #define
 /* I'm introducing this idea of a "tdef"
  * or, in other words, a text-#define
  * which mean that we define a text literal within a C #define macro

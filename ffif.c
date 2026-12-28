@@ -1,3 +1,4 @@
+// @system: capture "ffmpeg -i" output with popen, unfinished (doesn't compile)
 /* system calls from c and capturing output */
 #include <stdio.h>
 #include <stdlib.h>

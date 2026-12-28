@@ -1,3 +1,4 @@
+// @numbers: convert a probability to -10*log10(p)
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

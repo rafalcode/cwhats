@@ -1,3 +1,4 @@
+// @sorting: attempt at an in-place bottom-up merge sort (reads out of bounds)
 /* let's now take a known table of values and lead of a vector off of it */
 /* this is actaully an attempt at doing a merge sort */
 #include <stdlib.h>

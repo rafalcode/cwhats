@@ -1,3 +1,4 @@
+// @strings: build an output filename by inserting _2 before the extension
 /* give out file names base don input */
 #include <stdio.h>
 #include <stdlib.h>

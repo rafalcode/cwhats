@@ -1,3 +1,4 @@
+// @random: Numerical Recipes normal deviate, function only (doesn't compile, needs headers)
 /* this is the numerical recips code for this
  * with and if(idmun<1) quit line missing I think
  *

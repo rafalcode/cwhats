@@ -1,3 +1,4 @@
+// @numbers: table of sine and cosine values around the circle
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

@@ -1,3 +1,4 @@
+// @strings: a char array can't be assigned a literal after declaration, so fill it element by element
 /* have a look at 
  *
  * https://stackoverflow.com/questions/11614050/can-i-initialize-string-after-declaration

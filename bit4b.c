@@ -1,3 +1,4 @@
+// @bits: basic shifting, OR-ing and masking on an unsigned char
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

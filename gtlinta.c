@@ -1,3 +1,4 @@
+// @files: read the third column of a table into a growable struct array, skipping the header
 /* gtlint.c: Get Table Line INTeger:
  * populates an integer array from the thord column of a tbale -like file */
 #include <stdio.h>

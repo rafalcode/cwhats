@@ -1,3 +1,4 @@
+// @strings: print a string char by char, and why zsh shows a trailing %
 /* print me a freeform string:
    Elementary exercise that I don't appear to be able to get right
     No: I wasn't at fault, it's just zsh .. it adds an % and newline

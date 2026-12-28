@@ -1,3 +1,4 @@
+// @random: random walk on a grid until it hits the edge, 16 steps per rand() call
 /* hopefully less hilarious than hilarious exercise reading from a binary ped (bed0 file */
 #include<stdio.h>
 #include<math.h>

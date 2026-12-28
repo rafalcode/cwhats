@@ -1,3 +1,4 @@
+// @arrays: compare each array element with all the others, in circular order
 /* go around an array:
  * self avoiding, of course,. too trivial otherwise
  * in this way you are able to compare each element of 

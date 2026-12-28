@@ -1,3 +1,4 @@
+// @algorithms: assign random child floats to their nearest parent in a sorted array (doesn't compile)
 /* aownsa.c array owns another in various ways */
 #include <stdio.h>
 #include <stdlib.h>

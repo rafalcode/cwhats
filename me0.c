@@ -1,3 +1,4 @@
+// @sorting: merge two sorted halves in place, unfinished (doesn't compile)
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

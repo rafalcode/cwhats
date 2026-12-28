@@ -1,3 +1,4 @@
+// @pointers: array of pointers into another array, a dropped idea for skipping elements
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

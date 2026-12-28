@@ -1,3 +1,4 @@
+// @sorting: qsort an array of random numbers
 /* aownsa.c array owns another in various ways */
 #include <stdio.h>
 #include <stdlib.h>

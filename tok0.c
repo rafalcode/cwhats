@@ -1,3 +1,4 @@
+// @strings: strtok basics, handling the first token separately
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

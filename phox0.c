@@ -1,3 +1,4 @@
+// @random: normally distributed random numbers, Marsaglia polar method
 /* from https://phoxis.org/2013/05/04/generating-random-numbers-from-normal-distribution-in-c/ */
 #include <stdio.h>
 #include <math.h>

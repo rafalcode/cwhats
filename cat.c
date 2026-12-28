@@ -1,3 +1,4 @@
+// @numbers: print numeric strings with a fixed number of decimals using strtod and "%.*f"
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

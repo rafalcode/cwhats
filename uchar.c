@@ -1,3 +1,4 @@
+// @bits: ranges of char and unsigned char, and joining two chars into a short
 /* let's have a look at char and uchar */
 #include <stdio.h>
 #include <stdlib.h>

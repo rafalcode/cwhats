@@ -1,3 +1,4 @@
+// @strings: print the characters of one string that differ from another
 /* an exercise in getline: this is the original example from the man pages
  * note that it does lokk quite convenient, because the line's memory need not be allocated
  */

@@ -1,3 +1,4 @@
+// @numbers: codewars: digits raised to successive powers, unfinished (doesn't compile)
 /*
 ome numbers have funny properties. For example:
 

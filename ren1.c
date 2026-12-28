@@ -1,3 +1,4 @@
+// @filenames: show how badly encoded accented filenames would be fixed (dry run)
 #include <stdio.h>
 #include <stdlib.h>
 #include <locale.h>

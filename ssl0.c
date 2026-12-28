@@ -1,3 +1,4 @@
+// @system: MD5 hash of a string with OpenSSL
 /* dynamic string exercise */
 #include <stdio.h>
 #include <stdlib.h>

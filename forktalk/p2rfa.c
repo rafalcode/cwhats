@@ -1,3 +1,4 @@
+// @system: fork() with the parent calling wait() for the child
 #include <stdio.h>
 #include <stdlib.h>
 #include <unistd.h>

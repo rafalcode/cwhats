@@ -1,3 +1,4 @@
+// @random: write two sorted arrays of random floats to a file, blank line between them
 /* aownsa.c array owns another in various ways */
 #include <stdio.h>
 #include <stdlib.h>

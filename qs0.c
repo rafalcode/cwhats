@@ -1,3 +1,4 @@
+// @sorting: qsort floats while keeping original indices and ranks
 /* this is a simple use of qsort where the inices are also kept
 */
 #include <stdio.h>

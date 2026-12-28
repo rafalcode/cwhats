@@ -1,3 +1,4 @@
+// @arrays: growable int vector that counts occurrences of each distinct value
 /* how to build up an integer vector of arbitrary size 
 Note how we use a container for the vector. Sure it involves some extra functions */
 #include <stdio.h>

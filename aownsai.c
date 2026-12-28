@@ -1,3 +1,4 @@
+// @algorithms: assign random child values to their nearest parent, integer (long) version of aownsa.c
 /* aownsa.c array owns another in various ways */
 #include <stdio.h>
 #include <stdlib.h>

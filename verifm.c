@@ -1,3 +1,4 @@
+// @basics: why #define expressions need parentheses
 /* I got 2x4=7 yby loose use of the preprocessor (i.e. no parentheses)
  * what#s happening is that the +1 has fairly low precedence allowing
  * and the preprocessor is what it is, a text replacer! */

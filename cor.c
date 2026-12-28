@@ -1,3 +1,4 @@
+// @stats: Pearson correlation of two int arrays
 #include <stdio.h>
 #include <math.h>
 

@@ -1,3 +1,4 @@
+// @bioinformatics: equalise amino acid counts in the shortest subsequence (Nuritas test), 2026 rework
 /* eqaa.c equalise an amino acid sequence .. from the Nuritas test */
 #include <stdio.h>
 #include <stdlib.h>

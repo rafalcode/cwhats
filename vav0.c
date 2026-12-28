@@ -1,3 +1,4 @@
+// @basics: function with variable arguments: va_list, va_start, va_arg
 /* exercise using the variable arguments construct va_list.
 from cprogramming, authored by Alex Allain
 

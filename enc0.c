@@ -1,3 +1,4 @@
+// @bits: decode a prefix code given as a string of 0s and 1s into U, D, L, R moves
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

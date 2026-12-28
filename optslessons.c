@@ -1,3 +1,4 @@
+// @options: getopt after skipping the first positional arguments
 #include <ctype.h>
 #include <stdio.h>
 #include <stdlib.h>

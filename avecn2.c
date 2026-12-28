@@ -1,3 +1,4 @@
+// @strings: underscore positions in a string, avecn.c with new memory zeroed on realloc
 /* how to build up an integer vector of arbitrary size 
 Note how we use a container for the vector. Sure, it involves some extra functions */
 #include <stdio.h>

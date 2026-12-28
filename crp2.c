@@ -1,3 +1,4 @@
+// @stats: Chinese restaurant process in a struct, with normally distributed table capacities
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

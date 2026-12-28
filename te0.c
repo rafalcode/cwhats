@@ -1,3 +1,4 @@
+// @basics: a ternary needs its else part (doesn't compile)
 #include <stdio.h>
 #include <stdlib.h>
 

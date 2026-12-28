@@ -1,3 +1,4 @@
+// @system: print the bzip2 library version, a linking test
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

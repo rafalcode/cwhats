@@ -1,3 +1,4 @@
+// @bits: when a char turns negative, plus index tricks for left-right-right-left traversal
 // the range of a char, and when turns neg
 #include <stdio.h>
 #include <stdlib.h>

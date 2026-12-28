@@ -1,3 +1,4 @@
+// @pointers: declare and call a function pointer
 #include <stdio.h>
 void my_int_func(int x)
 {

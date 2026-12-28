@@ -1,3 +1,4 @@
+// @files: load one integer column of a table with getline and sscanf (doesn't compile)
 /* get line LOAD table data */
 #include <ctype.h>
 #include <stdio.h>

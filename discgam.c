@@ -1,3 +1,4 @@
+// @stats: rates for a discrete gamma distribution, mean or median per category
 /*
 Author: David Posada
 Date started: 8 june 205

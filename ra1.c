@@ -1,3 +1,4 @@
+// @bits: show the bytes of an int in memory to see endianness
 /* from: https://www.geeksforgeeks.org/little-and-big-endian-mystery/
  * and it mostly ecertainly is an mystery */ 
 #include <stdio.h>

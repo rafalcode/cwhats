@@ -1,3 +1,4 @@
+// @filenames: show each byte of a filename as int and hex
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

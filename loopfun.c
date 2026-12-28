@@ -1,3 +1,4 @@
+// @arrays: index order that bounces between the two ends of an array towards the middle
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

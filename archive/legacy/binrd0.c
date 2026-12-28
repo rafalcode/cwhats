@@ -1,3 +1,4 @@
+// @files: read N raw bytes of a binary file and print them as numbers, see binrd2.c
 /* hilarious exercise reading from a binary ped (bed0 file */
 #include<stdio.h>
 #include<stdlib.h>

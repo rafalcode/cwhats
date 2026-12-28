@@ -1,3 +1,4 @@
+// @basics: starter template with placeholders (doesn't compile)
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

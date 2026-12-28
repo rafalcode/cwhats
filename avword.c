@@ -1,3 +1,4 @@
+// @strings: growable string, appending one char at a time (doesn't compile)
 /* like avec and avsta but just an expanding string that's all */
 #include <stdio.h>
 #include <stdlib.h>

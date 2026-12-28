@@ -1,3 +1,4 @@
+// @numbers: fit N images into a fixed width, unfinished (doesn't compile)
 /* go around an array:
  * self avoiding, of course,. too trivial otherwise
  * in this way you are able to compare each element of 

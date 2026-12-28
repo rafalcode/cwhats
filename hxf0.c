@@ -1,3 +1,4 @@
+// @numbers: hexadecimal floats: print with "%a", parse with strtod (doesn't compile)
 /* Hex floats!
  *
  * This makes use of the C99 printf token "%a"

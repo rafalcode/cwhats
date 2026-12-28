@@ -1,3 +1,4 @@
+// @files: cut a wav file into chunks by time interval, with raw-to-wav and mono options
 /*  lopwav. the idea is to lop off either the start or the end of the file. All from the command line */
 
 #include<stdio.h>

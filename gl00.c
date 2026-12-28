@@ -1,3 +1,4 @@
+// @files: read all lines with getline, printing with "%.*s" to leave out the newline
 /* an exercise in getline: this is the original example from the man pages
  * note that getline() does look quite convenient, because the line's memory need not
  * be explicitly allocated, as the c lib does this.

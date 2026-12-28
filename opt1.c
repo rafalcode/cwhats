@@ -1,3 +1,4 @@
+// @options: getopt with flags, a value and leftover arguments
 #include <ctype.h>
 #include <stdio.h>
 #include <stdlib.h>

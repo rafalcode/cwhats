@@ -1,3 +1,4 @@
+// @random: hard-coded, simpler version of seev0.c (crashes)
 // seev stands for SEEd Vector
 // a way to seed a vecotr from an initial value
 // want to use for perturbing normal distros

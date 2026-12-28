@@ -1,3 +1,4 @@
+// @time: parse h:m:s.hh time strings with strtok
 /* adapting tok0 for time points */
 #include <stdio.h>
 #include <stdlib.h>

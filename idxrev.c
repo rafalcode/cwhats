@@ -1,3 +1,4 @@
+// @arrays: reverse every second pair of indices with XOR, for left-right-left traversal
 /* idxrev.c, reversing every second set of indices, useful for L-> R -> L traversings. */
 #include <stdio.h>
 #include <stdlib.h>

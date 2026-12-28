@@ -1,3 +1,4 @@
+// @matrix: lay out a small 1D array column-wise, then convert it to row-wise
 /* where we hard code a 0-5 number sequence to progress columnwise
    but we print it 
    */

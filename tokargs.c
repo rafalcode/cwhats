@@ -1,3 +1,4 @@
+// @strings: split a colon-separated argument with strtok, unfinished (doesn't compile)
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

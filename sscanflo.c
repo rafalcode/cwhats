@@ -1,3 +1,4 @@
+// @strings: sscanf successive floats from a string, using %n to track position
 /* scanning floats from a string using sscanf:
  * when scanning from files, the file pointer moves automatically
  * along hte file: not so with strings. Here is a way of reading bytes consumed */

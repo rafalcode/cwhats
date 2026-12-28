@@ -1,3 +1,4 @@
+// @strings: sscanf on strings, unfinished (doesn't compile)
 // sscanf'ing strings ... not easy.
 // sscanf is good with %d, but %s is very greedy
 #include <stdio.h>

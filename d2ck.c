@@ -1,3 +1,4 @@
+// @time: weekday and epoch time of a hard-coded date with mktime and strftime
 #include <stdio.h>
 #include <stdlib.h>
 #include <time.h>

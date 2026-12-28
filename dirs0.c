@@ -1,3 +1,4 @@
+// @files: check that a directory exists with opendir, then create a file in it
 /* dirs0.c, an exercise in checking whether a directory exists and then writing a file in that directory.
  * Note that if diretroy does not exist, it is not created.
  * The idea is that a DIR* needs to be declared and an attempt must be made to open it.

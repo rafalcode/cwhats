@@ -1,3 +1,4 @@
+// @matrix: getopt options for row/column-wise reordering of a range of line numbers
 #include <ctype.h>
 #include <stdio.h>
 #include <stdlib.h>

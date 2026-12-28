@@ -1,3 +1,4 @@
+// @strings: escaped backslashes and quotes in a string literal
 /* dynamic string exercise */
 #include <stdio.h>
 #include <stdlib.h>

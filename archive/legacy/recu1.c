@@ -1,3 +1,4 @@
+// @recursion: second try at recursive k-mer generation, using strncat, see recukmr.c
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

@@ -1,3 +1,4 @@
+// @random: Mersenne Twister (MT19937) random numbers
 /* B Murrary Merseene
  * from:
  * https://raw.githubusercontent.com/bmurray7/mersenne-twister-examples/master/c-mersenne-twister.c

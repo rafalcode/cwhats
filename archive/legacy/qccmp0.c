@@ -1,3 +1,4 @@
+// @strings: print a string by advancing its pointer, forerunner of qccmp.c
 /* quick char comp */
 #include<stdio.h>
 #include<stdlib.h>

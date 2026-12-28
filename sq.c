@@ -1,3 +1,4 @@
+// @arrays: index mappings for reducing 32-bit stereo samples to 16-bit and mono
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

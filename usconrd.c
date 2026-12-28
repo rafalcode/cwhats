@@ -1,3 +1,4 @@
+// @files: read a list of names and split each on underscores
 /* modification of matread but operating on words instead of floats */
 #include<stdio.h>
 #include<stdlib.h>

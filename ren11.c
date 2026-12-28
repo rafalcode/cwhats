@@ -1,3 +1,4 @@
+// @filenames: rename files with badly encoded accents, extended from ren1.c (does rename)
 #include <stdio.h>
 #include <stdlib.h>
 #include <locale.h>

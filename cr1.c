@@ -1,3 +1,4 @@
+// @matrix: lay out a small 1D array row-wise, then convert it to column-wise
 /* where we hard code a 0-5 number sequence to progress row-wise
  * pretty easy as that is the default for printf */
 #include <stdio.h>

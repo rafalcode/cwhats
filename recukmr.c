@@ -1,3 +1,4 @@
+// @recursion: generate all DNA k-mers by recursion and store them
 /* Generating kmers via recursion
  */
 #include <stdio.h>

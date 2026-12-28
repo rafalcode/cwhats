@@ -1,3 +1,4 @@
+// @files: count lines by their first character, after reading them with getline
 /* an exercise in getline: this is the original example from the man pages
  * note that getline() does look quite convenient, because the line's memory need not
  * be explicitly allocated

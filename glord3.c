@@ -1,3 +1,4 @@
+// @files: reorder a range of file lines between layouts, slurping the file first, needs only -n columns
 /* an exercise in getline: this is the original example from the man pages
  * note that getline() does look quite convenient, because the line's memory need not
  * be explicitly allocated

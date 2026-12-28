@@ -1,3 +1,4 @@
+// @strings: sscanf integers embedded in a string: use %d, not %i
 /* this prog demonstrates how when using sscanf to pick out intergets hidden in strings
  * that you need to use %d and not %i.
  */

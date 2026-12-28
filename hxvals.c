@@ -1,3 +1,4 @@
+// @bits: print the bytes of the largest 16-bit signed value, lowest byte first
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

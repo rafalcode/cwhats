@@ -1,3 +1,4 @@
+// @bits: generate byte positions for picking single shorts out of pairs of ints
 /* picking single shorts from mapping numbers */
 #include <stdio.h>
 #include <stdlib.h>

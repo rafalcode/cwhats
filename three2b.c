@@ -1,3 +1,4 @@
+// @bits: downsample 32-bit samples to 16-bit by shifting
 #include <stdio.h>
 #include <stdlib.h>
 #include <locale.h>

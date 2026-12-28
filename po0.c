@@ -1,3 +1,4 @@
+// @system: run a command with popen and read its output with getline
 /* system calls from c and capturing output */
 #include <stdio.h>
 #include <stdlib.h>

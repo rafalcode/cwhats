@@ -1,3 +1,4 @@
+// @arrays: realloc from NULL, then growing a string buffer
 /* simple realloc() exercises */
 #include <stdio.h>
 #include <stdlib.h>

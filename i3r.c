@@ -1,3 +1,4 @@
+// @arrays: reverse indices within each group of three, chatgpt version that doesn't work
 // chatgpt 
 // // I mean it doesn't work
 #include <stdio.h>

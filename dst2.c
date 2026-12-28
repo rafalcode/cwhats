@@ -1,3 +1,4 @@
+// @basics: size and padding of a struct that holds a short char array
 /* demsontrates using char str[N]'s in data structs.
  * note how N<4 is always given 4 bytes anyway. */
 #include <stdio.h>

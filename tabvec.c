@@ -1,3 +1,4 @@
+// @arrays: list the positions of each distinct value in a random int vector
 /* let's now take a known table of values and lead of a vector off of it */
 /* note this is limited in that we must know the total number of different integer values
  *

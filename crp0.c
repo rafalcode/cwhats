@@ -1,3 +1,4 @@
+// @stats: Chinese restaurant process simulation, three versions, the last with full tables masked out
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

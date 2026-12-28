@@ -1,3 +1,4 @@
+// @pointers: fill a string from a struct array through a moving pointer (doesn't compile)
 /* eqaa.c equalise an amino acid sequence .. from the Nuritas test */
 #include <stdio.h>
 #include <stdlib.h>

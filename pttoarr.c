@@ -1,3 +1,4 @@
+// @pointers: assign and realloc a char array through a double pointer in a struct
 /* assigning values to a pointer to an array
  * which is what amounts to a double pointer */
 #include <stdio.h>

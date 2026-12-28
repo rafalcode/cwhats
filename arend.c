@@ -1,3 +1,4 @@
+// @arrays: can an array carry an end marker instead of a known size? (doesn't compile)
 /* Can we deal with an array of unknown size?
  * I suppose we shouldn't have to. All aray size must be know in advance, sure.
  * But can we?  I suppose it would need a marker or sentinel */

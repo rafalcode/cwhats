@@ -1,3 +1,4 @@
+// @stats: histogram of random numbers as a probability density, written to a file
 #include <stdio.h>
 #include <stdlib.h>
 #include <math.h>

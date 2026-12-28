@@ -1,3 +1,4 @@
+// @strings: print a substring with "%.*s"
 /* pfcofs.c: PrintF Chars of String:
  * A substring printer ... but only using one printf statement */
 #include <stdio.h>

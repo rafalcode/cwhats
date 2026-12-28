@@ -1,3 +1,4 @@
+// @random: resample an array with replacement until all elements are the same
 /* Fisher Yates and making it look like
  * which I call fy0.c
  */

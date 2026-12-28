@@ -1,3 +1,4 @@
+// @arrays: step through an array two at a time, unfinished (doesn't compile)
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

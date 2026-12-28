@@ -1,3 +1,4 @@
+// @basics: printf with thousands separators and left-justified columns
 #include <stdio.h>
 #include <string.h>
 #include <locale.h>

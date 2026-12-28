@@ -1,3 +1,4 @@
+// @files: read a file with one name per line into nested word structs
 /* modification of matread but operating on words instead of floats */
 #include<stdio.h>
 #include<stdlib.h>

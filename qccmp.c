@@ -1,3 +1,4 @@
+// @strings: quick comparison of short strings, as a function and as macros
 /* quick char comp */
 #include<stdio.h>
 #include<stdlib.h>

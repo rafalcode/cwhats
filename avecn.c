@@ -1,3 +1,4 @@
+// @strings: record the positions of underscores in a string with a growable vector (author's caveat: buggy)
 /* how to build up an integer vector of arbitrary size 
 these programs are often copied pasted from, but this one is unusual,
 and actually leads to errors.

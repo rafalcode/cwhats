@@ -1,3 +1,4 @@
+// @time: print a file's modification time with ctime, localtime and strftime
 /* Takes an input file and uses it's time stamp for some time ops */
 #include<stdlib.h>
 #include<stdio.h>

@@ -1,3 +1,4 @@
+// @strings: roll a ring of linked chars along a string to look for a substring
 /* using fread to slup up a text file
  * now bear in mind you'll probably only want to read single word lists with this */
 #include<stdio.h>

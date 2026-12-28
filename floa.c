@@ -1,3 +1,4 @@
+// @arrays: a float array can't be assigned a brace list after declaration (doesn't compile)
 /* more experimentation assigning literals */
 #include <stdio.h>
 #include <stdlib.h>

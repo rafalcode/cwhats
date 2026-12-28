@@ -1,3 +1,4 @@
+// @random: print a comma-separated line of random integers, given length and maximum
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

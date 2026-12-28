@@ -1,3 +1,4 @@
+// @bits: int array with an attached bitmask to flag individual elements
 /* array with mask type */
 #include <stdio.h>
 #include <stdlib.h>

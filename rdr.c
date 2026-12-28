@@ -1,3 +1,4 @@
+// @files: dump the bytes of an uncompressed R .rds file, abandoned (hard-coded path)
 /* trying to look inside an rds file
  * cannot be compressed mind you
  * abandoned, not trivial to parse into matrix fasion I'd say */

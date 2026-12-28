@@ -1,3 +1,4 @@
+// @time: elapsed time from a file of HHmmss lines, shown in hours, minutes and seconds
 /* takes 6 digits and assumes it's a time, and will output epoch seconds
  * this is usefull for getting linear differences between times without worrying about the sexigesimals suchas mins and secs.
  */

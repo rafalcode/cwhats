@@ -1,3 +1,4 @@
+// @strings: codewars: format ten digits as a phone number
 #include <stdio.h>
 
 // exercises from codewars

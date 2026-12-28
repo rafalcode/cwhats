@@ -1,3 +1,4 @@
+// @basics: sundry tests: ternary precedence, "%.*s" to cut a filename at the dot, memset on a fixed array
 /* sundry tiny experiments all in the one program */
 #include <stdio.h>
 #include <stdlib.h>

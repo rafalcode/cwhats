@@ -1,3 +1,4 @@
+// @files: decode genotypes from a PLINK .bed binary file, given the number of samples
 /* hopefully less hilarious than hilarious exercise reading from a binary ped (bed0 file */
 #include<stdio.h>
 #include<math.h>

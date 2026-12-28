@@ -1,3 +1,4 @@
+// @pointers: nested structs with double pointers to char arrays: allocate, fill, print, free
 /* assigning values to a pointer to an array
  * which is what amounts to a double pointer */
 #include <stdio.h>

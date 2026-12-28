@@ -1,3 +1,4 @@
+// @numbers: round a float to 3 decimals, and how printf shows it
 /* exercises in precision */
 #include <stdio.h>
 #include <stdlib.h>

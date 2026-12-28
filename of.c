@@ -1,3 +1,4 @@
+// @files: step back in an output file with fseek and overwrite the last char
 /* give out file names base don input */
 #include <stdio.h>
 #include <stdlib.h>

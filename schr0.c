@@ -1,3 +1,4 @@
+// @strings: split a string into lines with strchr
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

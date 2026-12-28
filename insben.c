@@ -1,3 +1,4 @@
+// @sorting: insertion sort, Bentley's three-liner and an optimised version
 /* insertion sort ref bentley
  *
  * Describing it in english ain't that easy but here goes

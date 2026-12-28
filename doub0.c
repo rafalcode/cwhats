@@ -1,3 +1,4 @@
+// @numbers: categorise doubles by how close they are to an integer
 /* doub0:
  * we're inrertested in an vector of doubles
  * and how close each member is to a certain integer.

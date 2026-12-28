@@ -1,3 +1,4 @@
+// @bioinformatics: check a chosen window of the Nuritas sequence for enough surplus amino acids
 /* eqaa.c equalise an amino acid sequence .. from the Nuritas test */
 #include <stdio.h>
 #include <stdlib.h>

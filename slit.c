@@ -1,3 +1,4 @@
+// @strings: array of string literals
 // how to define an array of string literals
 // it's no problem! See below!
 #include <stdio.h>

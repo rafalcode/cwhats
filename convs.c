@@ -1,3 +1,4 @@
+// @strings: scramble the last letters of a string with simple char arithmetic
 /* playing with c's time function */
 #include <stdio.h>
 #include <stdlib.h>

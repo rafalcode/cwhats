@@ -1,3 +1,4 @@
+// @matrix: table of all pairwise distances between random points
 /* make a pairwise comparison table (PWCT) .. list out a table
  * where the index of the row represents the first of the pair, and each member of the row represents
  * the indices of the original sequence that they are compared with */

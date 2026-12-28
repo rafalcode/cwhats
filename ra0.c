@@ -1,3 +1,4 @@
+// @bits: random ints split into signed and unsigned shorts, casting and endianness
 /* just messing with random() and endianness */
 #include <stdio.h>
 #include <stdlib.h>

@@ -1,3 +1,4 @@
+// @random: permutations with a bit array, unfinished (doesn't compile)
 /* I leave this here really just for the record
  * it's a bloomn filter type of way of obtaining random
  * permutations.

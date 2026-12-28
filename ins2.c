@@ -1,3 +1,4 @@
+// @sorting: insertion sort as a function
 /* insertion sort */
 #include <stdio.h>
 #include <stdlib.h>

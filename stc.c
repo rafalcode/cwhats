@@ -1,3 +1,4 @@
+// @strings: strncpy into a fixed char array
 /* just checking strncpy to a un-malloced site */
 #include <stdio.h>
 #include <stdlib.h>

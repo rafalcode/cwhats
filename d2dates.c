@@ -1,3 +1,4 @@
+// @time: difference in days between two DDMMYYYY dates
 // from chag
 #include <stdio.h>
 #include <stdlib.h>

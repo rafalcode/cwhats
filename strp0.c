@@ -1,3 +1,4 @@
+// @time: parse a date string with strptime, using %I rather than %H when there is %p
 #define _XOPEN_SOURCE
 #include <stdio.h>
 #include <stdlib.h>

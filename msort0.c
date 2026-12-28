@@ -1,3 +1,4 @@
+// @sorting: start of a merge sort on a shuffled array, first pass only
 /* merge sort using Fisher ates to create random perm of array. */
 #include <stdio.h>
 #include <stdlib.h>

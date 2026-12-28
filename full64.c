@@ -1,3 +1,4 @@
+// @bits: 64-bit masks need UL constants
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

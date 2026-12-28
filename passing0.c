@@ -1,3 +1,4 @@
+// @pointers: change a struct inside a function through its pointer, not through a local copy
 /* Lesson in passing in a sructure to a function
  * and how to get it to change. I've foten used a dummy variable within
  * the function, but this turns out to be not so clever, as demonstratd here */

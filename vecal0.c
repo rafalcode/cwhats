@@ -1,3 +1,4 @@
+// @arrays: shift a list of numbers by an offset and print it as a Python list
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

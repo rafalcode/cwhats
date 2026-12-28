@@ -1,3 +1,4 @@
+// @filenames: variant of ren11.c with fewer character mappings (does rename)
 #include <stdio.h>
 #include <stdlib.h>
 #include <locale.h>

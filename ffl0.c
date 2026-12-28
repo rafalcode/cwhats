@@ -1,3 +1,4 @@
+// @basics: progress counter and spinner using \r, \b and fflush
 #include <stdio.h>
 #include <unistd.h>
 

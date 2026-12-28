@@ -1,3 +1,4 @@
+// @arrays: codewars: does array b hold the squares of array a?
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

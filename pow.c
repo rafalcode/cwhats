@@ -1,3 +1,4 @@
+// @numbers: C has no ** operator (doesn't compile)
 /* just checking strncpy to a un-malloced site */
 #include <stdio.h>
 #include <stdlib.h>

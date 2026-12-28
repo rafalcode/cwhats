@@ -1,3 +1,4 @@
+// @random: grow a vector of random values from a seed size, multiplier and reducing factor
 // seev stands for SEEd Vector
 // a way to seed a vecotr from an initial value
 // want to use for perturbing normal distros

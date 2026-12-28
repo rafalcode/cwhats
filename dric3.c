@@ -1,3 +1,4 @@
+// @graphics: simulate sites racing by random jumps and draw their tracks with cairo
 /*  a bouncing site race */
 #include <stdio.h>
 #include <stdlib.h>

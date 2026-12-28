@@ -1,3 +1,4 @@
+// @basics: memset can't set doubles, it works byte by byte
 /* a bit inconclusive */
 /* Yes well, memset is farily limited. It is after all entirely byte oriented.*/
 #include <stdio.h>

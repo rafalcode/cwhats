@@ -1,3 +1,4 @@
+// @numbers: the famous fast inverse square root, 32-bit
 /* the famous inverse square root: 32 bit only */
 #include <stdio.h>
 #include <stdlib.h>

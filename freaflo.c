@@ -1,3 +1,4 @@
+// @files: read a column of floats with fread, blank lines separating the arrays
 /* using fread to read floats given in single column
  * empty lines denote a different array of floats */
 
