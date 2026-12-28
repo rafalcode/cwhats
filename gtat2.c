@@ -10,14 +10,15 @@
         (a)=realloc((a), (b)*sizeof(t)); \
     }
 
-#define CONDREALLOC2(x, b, c, a, z, t) \
+#define CONDREALLOC2(x, b, c, a, z, p, t, u) \
     if((x)>=((b)-1)) { \
         (b) += (c); \
         (a)=realloc((a), (b)*sizeof(t)); \
         (z)=realloc((z), (b)*sizeof(t)); \
+        (p)=realloc((p), (b)*sizeof(u)); \ 
     }
 
-#define FTHRESH 1.
+#define FTHRESH 10.
 
 typedef struct  /* tast_t table struct type */
 {
@@ -28,6 +29,7 @@ typedef struct  /* tast_t table struct type */
 typedef struct /* av_c */
 {
     int vbf, vsz, *s /*start (idx)  of burst */, *d /* duration of burst */;
+    float *p /* peak of this burst */;
 } av_c;
 
 av_c *crea_avc(int vbf)
@@ -36,6 +38,7 @@ av_c *crea_avc(int vbf)
     avc->vbf=vbf;
     avc->s=malloc(avc->vbf*sizeof(int));
     avc->d=malloc(avc->vbf*sizeof(int));
+    avc->p=malloc(avc->vbf*sizeof(float));
     avc->vsz=0;
     return avc;
 }
@@ -43,7 +46,7 @@ av_c *crea_avc(int vbf)
 void condrea_avc(av_c *avc)
 {
     /* somewhat trivial, but idea is that, as avc is a container, it can be re-alloced inside a function */
-    CONDREALLOC2(avc->vsz, avc->vbf, GBUF, avc->s, avc->d, int);
+    CONDREALLOC2(avc->vsz, avc->vbf, GBUF, avc->s, avc->d, avc->p, int, float);
     return;
 }
 
@@ -52,6 +55,7 @@ void norm_avc(av_c *avc)
     /* somewhat trivial, but idea is that, as avc is a container, it can be re-alloced inside a function */
     avc->s=realloc(avc->s, avc->vsz*sizeof(int));
     avc->d=realloc(avc->d, avc->vsz*sizeof(int));
+    avc->p=realloc(avc->p, avc->vsz*sizeof(float));
     return;
 }
 
@@ -59,6 +63,7 @@ void free_avc(av_c *avc)
 {
     free(avc->s);
     free(avc->d);
+    free(avc->p);
     free(avc);
     return;
 }
@@ -106,8 +111,8 @@ int main( int argc, char *argv[] )
     int ndr=k; // Num of Data Rows
     printf("ndr=%i\n", ndr); 
 
-    for(i=0;i<ndr;++i)
-        printf("%d-%02d-%02d %02d:%02d:%02d = %2.2f\n", taarr[i].dt.tm_year, taarr[i].dt.tm_mon, taarr[i].dt.tm_mday, taarr[i].dt.tm_hour, taarr[i].dt.tm_min, taarr[i].dt.tm_sec, taarr[i].num); 
+    // for(i=0;i<ndr;++i)
+    //     printf("%d-%02d-%02d %02d:%02d:%02d = %2.2f\n", taarr[i].dt.tm_year, taarr[i].dt.tm_mon, taarr[i].dt.tm_mday, taarr[i].dt.tm_hour, taarr[i].dt.tm_min, taarr[i].dt.tm_sec, taarr[i].num); 
 
     // processing our array
     unsigned char inbu=0; // in burst
@@ -120,18 +125,21 @@ int main( int argc, char *argv[] )
             condrea_avc(avc);
             avc->s[avc->vsz]=i;
             avc->d[avc->vsz]=1;
+            avc->p[avc->vsz]=taarr[i].num;
          } else if( inbu & (taarr[i].num <FTHRESH)) {
              inbu=0;
             avc->vsz++;
          } else if ( inbu & (taarr[i].num >= FTHRESH)) {
             avc->d[avc->vsz]++;
+            if(avc->p[avc->vsz] < taarr[i].num)
+                avc->p[avc->vsz]=taarr[i].num;
          }
     }
     // norm_avc(avc);
     printf("number of inbu's= %i\n", avc->vsz); 
 
     for(i=0; i<avc->vsz; i++) {
-        printf("%i) s:%i d:%i\n", i, avc->s[i], avc->d[i]);
+        printf("%i) s:%i d:%i p:%4.2f\n", i, avc->s[i], avc->d[i], avc->p[i]);
     }
 
     free_avc(avc);
