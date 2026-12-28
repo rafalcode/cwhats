@@ -123,13 +123,12 @@ int main(int argc, char *argv[])
     printf("Elements of first parent array, each with its list of elements in child arrayi which they \"2own\":\n\n");
     for(k=0;k<n;k++) {
         ulim= uplim01(arr1, k, n, "pt_as_mid");
-        while(arr2[k2] <= ulim) {
+        while((k2<m) && (arr2[k2] <= ulim)) {
             oarr1[k] = k2;
 #ifdef DBG
             printf("is %4.4f less than %4.4f? ... ", arr2[k2], uplim01(arr1, k, n, "pt_as_mid")); 
 #endif
             k2++;
-            if(k2==m)break;
         }
 #ifdef DBG
         printf("\n"); 
@@ -143,12 +142,12 @@ int main(int argc, char *argv[])
     printf("\n"); 
 #endif
 
-    int lastgoodidx; // needed because we're using -1 as the index value for a arr1 eleemtn that owns no arr2's.
-    int sum=0;
+    int lastgoodidx=0; // needed because we're using -1 as the index value for a arr1 eleemtn that owns no arr2's.
+    int sum=0, nch /* number of children */;
     int nparents=0;
 
     // first element
-    if(oarr1[0] != -1)
+    if((oarr1[0] != -1) || opstru.nflag)
         printf("%4.4f: ", arr1[0]);
     if(!opstru.nflag)
         for(j=0;j<=oarr1[0];++j)
@@ -174,8 +173,9 @@ int main(int argc, char *argv[])
 
         } else {
             printf("%4.4f: ", arr1[i]); // all parent elements will be printed with nflag.
-            printf("%i\n", oarr1[i]+1-lastgoodidx);
-            sum += oarr1[i]+1-lastgoodidx;
+            nch = (oarr1[i] == -1)? 0 : oarr1[i]+1-lastgoodidx;
+            printf("%i\n", nch);
+            sum += nch;
             nparents++;
         }
     }

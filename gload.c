@@ -44,8 +44,9 @@ int main(int argc, char *argv[])
 
     while ((nread = getline(&tline, &len, fin)) != -1) {
         CONDREALLOC(asz, tbuf, GBUF, taarr, tast_t);
-        sscanf(tline, "%*s %*s %i %*s", &taarr[asz].num);
-        asz++;
+        // header (or any line without a number in 3rd column) is skipped
+        if(sscanf(tline, "%*s %*s %i %*s", &taarr[asz].num) == 1)
+            asz++;
     }
 
     for(i=0;i<asz;++i) 

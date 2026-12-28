@@ -121,13 +121,12 @@ int main(int argc, char *argv[])
     int k=0, k2=0;
     for(k=0;k<n;k++) {
         ulim= uplim(arr1, k, n, dynmx);
-        while(arr2[k2] <= ulim) {
+        while((k2<m) && (arr2[k2] <= ulim)) {
             oarr1[k] = k2;
 #ifdef DBG
             printf("is %li less than %li? ... ", arr2[k2], uplim(arr1, k, n, dynmx)); 
 #endif
             k2++;
-            if(k2==m)break;
         }
 #ifdef DBG
         printf("\n"); 
@@ -141,8 +140,8 @@ int main(int argc, char *argv[])
     printf("\n"); 
 #endif
 
-    int lastgoodidx; // needed because we're using -1 as the index value for a arr1 eleemtn that owns no arr2's.
-    int sum=0;
+    int lastgoodidx=0; // needed because we're using -1 as the index value for a arr1 eleemtn that owns no arr2's.
+    int sum=0, nch /* number of children */;
     int nparents=0;
 
     // printf("Elements of first parent array, each with its list of elements in child array which they \"own\":\n\n");
@@ -184,8 +183,9 @@ int main(int argc, char *argv[])
 
         } else {
             printf("%li: ", arr1[i]); // all parent elements will be printed with nflag.
-            printf("%i\n", oarr1[i]+1-lastgoodidx);
-            sum += oarr1[i]+1-lastgoodidx;
+            nch = (oarr1[i] == -1)? 0 : oarr1[i]+1-lastgoodidx;
+            printf("%i\n", nch);
+            sum += nch;
             nparents++;
         }
     }
