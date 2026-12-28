@@ -34,7 +34,7 @@ enum
 };
 
 static uint32_t  mt[N];
-static uint16_t  index;
+static uint16_t  mtidx;
 
 // Re-init with a given seed
 void Initialize(const uint32_t  seed)
@@ -43,7 +43,7 @@ void Initialize(const uint32_t  seed)
     mt[0] = seed;
     for ( i = 1; i < N; i++ )
         mt[i] = (F * (mt[i - 1] ^ (mt[i - 1] >> 30)) + i);
-    index = N;
+    mtidx = N;
 }
 
 static void Twist()
@@ -60,7 +60,7 @@ static void Twist()
 
         mt[i] = mt[(i + M) % N] ^ xA;
     }
-    index = 0;
+    mtidx = 0;
 }
 
 // Obtain a 32-bit random number
@@ -71,13 +71,13 @@ void ExtractU32a(unsigned *arr, unsigned *tarr, int sz)
     int i, j;
    
     for(j=0;j<sz;++j) {
-        i = index;
-        if ( index >= N ) {
+        i = mtidx;
+        if ( mtidx >= N ) {
             Twist();
-            i = index;
+            i = mtidx;
         }
         y = mt[i];
-        index = i + 1;
+        mtidx = i + 1;
 
         y ^= (y >> U);
         y ^= (y << S) & B;

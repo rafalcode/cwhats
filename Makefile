@@ -1,6 +1,6 @@
 CC=gcc
 CFLAGS0=-g -Wall
-CFLAGS=-g -Wall -std=c99
+CFLAGS=-g -Wall -std=gnu99
 DBGCFLAGS=-g -Wall -DDBG
 SPECLIBS=
 BZLIBS=-lbz2
@@ -400,45 +400,45 @@ cr1x: cr1x.c
 crwise: crwise.c
 	${CC} ${CFLAGS} -o $@ $^
 lit0: lit0.c
-	${CC} ${CFLAGS} -std=c99 -o $@ $^
+	${CC} ${CFLAGS} -std=gnu99 -o $@ $^
 
 vecal0: vecal0.c
-	${CC} ${CFLAGS} -std=c99 -o $@ $^
+	${CC} ${CFLAGS} -std=gnu99 -o $@ $^
 
 
 # overflow
 ov0: ov0.c
-	${CC} ${CFLAGS} -std=c99 -o $@ $^
+	${CC} ${CFLAGS} -std=gnu99 -o $@ $^
 
 mergeatt: mergeatt.c
-	${CC} ${CFLAGS} -std=c99 -o $@ $^
+	${CC} ${CFLAGS} -std=gnu99 -o $@ $^
 
 verifm: verifm.c
-	${CC} ${CFLAGS} -std=c99 -o $@ $^
+	${CC} ${CFLAGS} -std=gnu99 -o $@ $^
 
 # System call templates. Use these to make system calls from c code.
 scalltp0: scalltp0.c
-	${CC} ${CFLAGS} -std=c99 -o $@ $^
+	${CC} ${CFLAGS} -std=gnu99 -o $@ $^
 
 tabvec: tabvec.c
-	${CC} ${CFLAGS} -std=c99 -o $@ $^
+	${CC} ${CFLAGS} -std=gnu99 -o $@ $^
 
 upstep0: upstep0.c
-	${CC} ${CFLAGS} -std=c99 -o $@ $^
+	${CC} ${CFLAGS} -std=gnu99 -o $@ $^
 
 floa: floa.c
-	${CC} ${CFLAGS} -std=c99 -o $@ $^
+	${CC} ${CFLAGS} -std=gnu99 -o $@ $^
 
 vav0: vav0.c
 	${CC} ${CFLAGS} -o $@ $^
 
 # comparison of doubles
 doub0: doub0.c
-	${CC} ${CFLAGS} -std=c99 -o $@ $^ -lm
+	${CC} ${CFLAGS} -std=gnu99 -o $@ $^ -lm
 
 # testing strcat
 cat: cat.c
-	${CC} ${CFLAGS} -std=c99 -o $@ $^ -lm
+	${CC} ${CFLAGS} -std=gnu99 -o $@ $^ -lm
 
 # pi approximations:
 # # lesson learned: never use -D__USE_MISC! it's a wrangle (features.h)
