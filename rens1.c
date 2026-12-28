@@ -14,7 +14,8 @@ int main(int argc, char *argv[])
     size_t ln;
     ln=strlen(argv[1]);
     for(i=0;i<ln;++i) {
-        printf("%c:%x ", argv[1][i], argv[1][i]);
+        // printf("%c:%x ", argv[1][i], argv[1][i]);
+        printf("%i:%x ", (int)argv[1][i], (int)argv[1][i]);
     }
     return 0;
 }

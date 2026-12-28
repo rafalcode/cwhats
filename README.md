@@ -10,6 +10,18 @@ There seems to have been changes in this, and `unistd.h` is no longer the header
 
 # Contents
 
+## Consolidated examples
+
+The top level contains the maintained example for each consolidated family.
+Earlier attempts are retained under [`archive/legacy`](archive/legacy/README.md)
+for reference but are not included in the default build.
+
+* `recukmr.c` supersedes `recu0.c` and `recu1.c` for recursive nucleotide
+  k-mer generation.
+* `tokfn2.c` supersedes `tokfn.c` and also records token lengths.
+* `qccmp.c` supersedes `qccmp0.c` for short-string comparison.
+* `binrd2.c` supersedes `binrd0.c` for decoding PLINK BED data.
+
 
 ## gorounda.c
 The name is a mnemonic for "Go around array" and it's used for comparing the
@@ -95,4 +107,3 @@ Remember %*s the asterisk is the don't-care qualifier.
 
 # pfcofs
 how to use printf("%.*s") sometimes quite useful
-
