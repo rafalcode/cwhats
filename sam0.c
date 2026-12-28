@@ -1,9 +1,9 @@
-// @arrays: codewars: same squares problem as sa0.c, sorting first, unfinished (doesn't compile)
+// @arrays: codewars: same squares problem as sa0.c, sorting first, unfinished
 #include <stdio.h>
 
 // exercises from codewars
 
-void ord(int *a, int n)
+void ord(float *a, int n)
 {
     int i, j;
     float t;

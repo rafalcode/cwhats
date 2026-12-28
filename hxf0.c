@@ -1,4 +1,4 @@
-// @numbers: hexadecimal floats: print with "%a", parse with strtod (doesn't compile)
+// @numbers: hexadecimal floats: print with "%a", parse with strtod
 /* Hex floats!
  *
  * This makes use of the C99 printf token "%a"
@@ -58,6 +58,6 @@ int main(int argc, char *argv[])
 
     printf("The overall gist to this is that it's best to think in terms of nybbles, as in 4bit sequences\n");
     printf("and the first one represents sixteenths, the second twofivesixth's etc etc. It's probably\n");
-    printf("best to calle them "p-4"ths, p-8ths, p-12ths to make it pronounceable at least's probably\n");
+    printf("best to calle them \"p-4\"ths, p-8ths, p-12ths to make it pronounceable at least's probably\n");
    return 0;
 }

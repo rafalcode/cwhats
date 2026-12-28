@@ -1,4 +1,4 @@
-// @strings: growable string, appending one char at a time (doesn't compile)
+// @strings: growable string, appending one char at a time
 /* like avec and avsta but just an expanding string that's all */
 #include <stdio.h>
 #include <stdlib.h>
@@ -29,7 +29,7 @@ av_c *crea_avc(int vbf)
 void app_avc(av_c *avc, char mychar)
 {
     /* somewhat trivial, but idea is that, as avc is a container, it can be re-alloced inside a function */
-    CONDREALLOC(avc->vsz, avc->vbf, GBUF, avc->v, char);
+    CONDREALLOCW(avc->vsz, avc->vbf, GBUF, avc->v, char);
     avc->v[avc->vsz++]=mychar;
     return;
 }

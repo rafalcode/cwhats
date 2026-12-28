@@ -1,5 +1,5 @@
-// @basics: set struct members inside a realloc macro (doesn't compile)
-/* very tricky setting struct tio zero in a macro
+// @basics: set struct members inside a realloc macro
+/* very tricky setting struct tio zero in a macro */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
@@ -24,7 +24,7 @@
         (b) += (c); \
         (a)=realloc((a), (b)*sizeof(t)); \
         for(int i=((b)-(c)); i<(b); ++i) { \
-            (a)[i] = {5, 5, 5, 5}; \
+            (a)[i] = (t){5, 5, 5, 5}; \
         } \
     }
 // following is like atoi (natoi), but does not require \0 at end, only a simplesequence of chars of size n

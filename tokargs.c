@@ -1,4 +1,4 @@
-// @strings: split a colon-separated argument with strtok, unfinished (doesn't compile)
+// @strings: split a colon-separated argument with strtok, unfinished
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
@@ -31,7 +31,7 @@ int main(int argc, char *argv[])
 		printf("strtok returned NULL\n"); 
 	} else {
         CONDREALLOC(casz, cabf, GBUF, ca, char*);
-        ca[casz++]
+        ca[casz++]=tk;
 		printf("First strtok:\n%s(size=%zu)\n", tk, strlen(tk));
     }
 

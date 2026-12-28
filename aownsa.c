@@ -1,4 +1,4 @@
-// @algorithms: assign random child floats to their nearest parent in a sorted array (doesn't compile)
+// @algorithms: assign random child floats to their nearest parent in a sorted array
 /* aownsa.c array owns another in various ways */
 #include <stdio.h>
 #include <stdlib.h>
@@ -122,11 +122,11 @@ int main(int argc, char *argv[])
     int k=0, k2=0;
     printf("Elements of first parent array, each with its list of elements in child arrayi which they \"2own\":\n\n");
     for(k=0;k<n;k++) {
-        ulim= uplim01(arr1, k, n);
+        ulim= uplim01(arr1, k, n, "pt_as_mid");
         while(arr2[k2] <= ulim) {
             oarr1[k] = k2;
 #ifdef DBG
-            printf("is %4.4f less than %4.4f? ... ", arr2[k2], uplim01(arr1, k, n)); 
+            printf("is %4.4f less than %4.4f? ... ", arr2[k2], uplim01(arr1, k, n, "pt_as_mid")); 
 #endif
             k2++;
             if(k2==m)break;

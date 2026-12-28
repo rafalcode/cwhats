@@ -277,7 +277,7 @@ poi0: poi0.c
 	${CC} ${CFLAGS} -o $@ $^ -lm
 
 aownsa: aownsa.c
-	${CC} ${CFLAGS} -o $@ $^ -lm
+	${CC} ${CFLAGS0} -o $@ $^ -lm
 # change from floating point to long longs!
 aownsai: aownsai.c
 	${CC} ${CFLAGS} -o $@ $^ -lm
@@ -369,7 +369,7 @@ gl2: gl2.c
 
 # use getline (which convenient assigns buffer space for you to read table like data.
 gload: gload.c
-	${CC} ${CFLAGS} -o $@ $^
+	${CC} ${CFLAGS0} -o $@ $^
 
 glord: glord.c
 	${CC} ${CFLAGS} -o $@ $^

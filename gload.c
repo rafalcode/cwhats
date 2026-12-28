@@ -1,4 +1,4 @@
-// @files: load one integer column of a table with getline and sscanf (doesn't compile)
+// @files: load one integer column of a table with getline and sscanf
 /* get line LOAD table data */
 #include <ctype.h>
 #include <stdio.h>
@@ -13,7 +13,7 @@
         (b) += (c); \
         (a)=realloc((a), (b)*sizeof(t)); \
         for(i=((b)-(c));i<(b);++i) \
-            ((a)[i]) = NULL; \
+            (a)[i].num = 0; \
     }
 
 typedef struct  /* tast_t table struct type */
@@ -37,13 +37,13 @@ int main(int argc, char *argv[])
 
     int tbuf=GBUF;
 
-    tast_t *taarr=malloc(tbuf*sizeof(tast_t*));
+    tast_t *taarr=malloc(tbuf*sizeof(tast_t));
 
     int asz=0;
     char *tline=NULL;
 
-    while ((nread = getline(tline, &len, fin)) != -1) {
-        CONDREALLOC(asz, tbuf, GBUF, taarr, tast_t*);
+    while ((nread = getline(&tline, &len, fin)) != -1) {
+        CONDREALLOC(asz, tbuf, GBUF, taarr, tast_t);
         sscanf(tline, "%*s %*s %i %*s", &taarr[asz].num);
         asz++;
     }
@@ -54,6 +54,6 @@ int main(int argc, char *argv[])
 
     free(taarr);
     free(tline);
-    fclose(stream);
+    fclose(fin);
     exit(EXIT_SUCCESS);
 }

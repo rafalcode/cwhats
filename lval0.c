@@ -1,4 +1,4 @@
-// @pointers: fill a string from a struct array through a moving pointer (doesn't compile)
+// @pointers: fill a string from a struct array through a moving pointer
 /* eqaa.c equalise an amino acid sequence .. from the Nuritas test */
 #include <stdio.h>
 #include <stdlib.h>
@@ -7,7 +7,7 @@
 #include <unistd.h>
 
 #define PRESZ 9 // pre-sze
-#defnee myc 'V'
+#define myc 'V'
 
 typedef struct /*cx_t */
 {

@@ -1,4 +1,4 @@
-// @numbers: compare approximations to pi, also as hex floats (doesn't compile)
+// @numbers: compare approximations to pi, also as hex floats
 /* approximations to pi and what they might tell you about differences and accuracies 
  * taken from
  * https://en.wikipedia.org/wiki/Approximations_of_%CF%80
@@ -22,7 +22,7 @@ int main(int argc, char *argv[])
    printf("True pi= %4.2f %4.4f %4.12f\n%4.36f, %a\n", M_PI, M_PI, M_PI, M_PI, M_PI); 
    printf("\n"); 
    for(i=0;i<asz;++i) 
-       numsz[i]=strlen(sprintf("%a", f2[i]));
+       numsz[i]=snprintf(NULL, 0, "%a", f2[i]);
    for(i=0;i<asz;++i) 
        printf("%4.6f - %a- %i\n", f2[i], f2[i], numsz[i]);
    printf("\n"); 

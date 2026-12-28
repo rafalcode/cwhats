@@ -1,4 +1,4 @@
-// @stats: Hardy-Weinberg genotype proportions, unfinished (doesn't compile)
+// @stats: Hardy-Weinberg genotype proportions, unfinished
 /* how to build up an integer vector of arbitrary size 
 Note how we use a container for the vector. Sure it involves some extra functions */
 #include <stdio.h>
@@ -90,13 +90,14 @@ int main(int argc, char *argv[])
 
     int n=atoi(argv[1]);
     float a1p=atof(argv[2]); // proportion of the a1p allele
-    float gtpa=malloc(3*sizeof(float)); // genotype proportion array.
+    float *gtpa=malloc(3*sizeof(float)); // genotype proportion array.
     // assign according to HWE
     gtpa[0]=pow(a1p,2);
     gtpa[1]=2*(1-a1p)*a1p;
     gtpa[2]=pow((1-a1p),2);
 
     int *ia= malloc(12*sizeof(int));
+    int i;
     for(i=0;i<12;++i) 
         ia[i]=(int)(4*(float)rand()/RAND_MAX);
 

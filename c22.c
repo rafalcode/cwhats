@@ -1,4 +1,4 @@
-// @strings: array of command strings, inconclusive (doesn't compile)
+// @strings: array of command strings, inconclusive
 /* a bit inconclusive */
 #include <stdio.h>
 #include <stdlib.h>
@@ -11,7 +11,7 @@ int main(int argc, char *argv[])
         exit(EXIT_SUCCESS);
     }
     int i;
-    char *c[2]={"uptime", sprintf(ZZm"uname"};
+    char *c[2]={"uptime", "uname"};
     for(i=0;i<2;++i) 
         printf("%s\n", c[i]);
 
